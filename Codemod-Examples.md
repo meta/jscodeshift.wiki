@@ -1,2 +1,3 @@
 - [js-codemod](https://github.com/cpojer/js-codemod/) - Codemod scripts to transform code to next generation JS
 - [react-codemod](https://github.com/reactjs/react-codemod) - React codemod scripts to update React APIs
+- [js-transforms](https://github.com/jhgg/js-transforms) - Some documented codemod experiments to help you learn.
