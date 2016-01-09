@@ -1,11 +1,37 @@
-### Intro
+## Intro
 
 TODO
 
-### Paths
+## Paths
 
 TODO
 
-### Collections
+## Collections
+
+- size
+
+- forEach
+
+- filter
+
+- map
+
+- nodes
+
+- at
+
+- get
+
+- getTypes
+
+- isOfType
+
+- toSource
+
+
+## Extensions
+
+
+## Templates
 
 TODO
