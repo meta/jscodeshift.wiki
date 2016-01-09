@@ -31,6 +31,50 @@ TODO
 
 ## Extensions
 
+TODO
+
+### Node
+
+- find 
+
+- closestScope
+
+- closest
+
+- getVariableDeclarators 
+
+- replaceWith
+
+- insertBefore
+
+- insertAfter
+
+- remove
+
+### VariableDeclarator
+
+- findVariableDeclarators
+
+- requiresModule
+
+- renameTo
+
+### JSX
+
+- findJSXElements
+
+- findJSXElementsByModuleName
+
+- hasAttributes
+
+- hasChildren
+
+- childNodes
+
+- childElements
+
+- getRootName
+
 
 ## Templates
 
