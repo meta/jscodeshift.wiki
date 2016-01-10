@@ -6,27 +6,67 @@ TODO
 
 TODO
 
+#### parent
+
+#### scope
+
+#### node
+
+#### value
+
+Same as `node`
+
+#### prune
+
 ## Collections
 
-- size
+#### filter
+  
+Returns a new collection containing the nodes for which the callback returns `true`.
 
-- forEach
+#### forEach
 
-- filter
+Executes callback for each node/path in the collection.
 
-- map
+#### map
 
-- nodes
+Executes the callback for every path in the collection and returns a new
+collection from the return values (which must be paths).
 
-- at
+The callback can return null to indicate to exclude the element from the
+new collection.
 
-- get
+If an array is returned, the array will be flattened into the result
+collection.
 
-- getTypes
+#### size
 
-- isOfType
+Returns the number of elements in this collection.
 
-- toSource
+#### nodes
+
+Returns an array of AST nodes in this collection.
+
+#### at
+
+Returns a new collection containing only the element at position index.
+
+In case of a negative index, the element is taken from the end:
+
+  .at(0)  - first element
+  .at(-1) - last element
+
+#### get
+
+Proxies to NodePath#get of the first path.
+
+#### isOfType
+
+Returns true if this collection has the type 'type'.
+
+#### toSource
+
+Returns pretty printed JS code.
 
 
 ## Extensions
@@ -35,47 +75,106 @@ TODO
 
 ### Node
 
-- find 
+#### find
 
-- closestScope
+Find nodes of a specific type within the nodes of this collection.
 
-- closest
+#### closestScope
 
-- getVariableDeclarators 
+Returns a collection containing the paths that create the scope of the
+currently selected paths. Dedupes the paths.
 
-- replaceWith
+#### closest
 
-- insertBefore
+Traverse the AST up and finds the closest node of the provided type.
 
-- insertAfter
+#### getVariableDeclarators
 
-- remove
+Finds the declaration for each selected path. Useful for member expressions
+or JSXElements. Expects a callback function that maps each path to the name
+to look for.
+
+If the callback returns a falsey value, the element is skipped.
+
+#### replaceWith
+
+Simply replaces the selected nodes with the provided node. If a function
+is provided it is executed for every node and the node is replaced with the
+functions return value.
+
+#### insertBefore
+
+Inserts a new node before the current one.
+
+#### insertAfter
+
+Inserts a new node after the current one.
+
+#### remove
+
+Removes all the paths in the current collection from the AST.
 
 ### VariableDeclarator
 
-- findVariableDeclarators
+#### findVariableDeclarators
 
-- requiresModule
+Finds all variable declarators, optionally filtered by name.
 
-- renameTo
+#### requiresModule
+
+Returns a function that returns true if the provided path is a variable
+declarator and requires one of the specified module names.
+
+#### renameTo
+
+Renames a variable and all its occurrences.
 
 ### JSX
 
-- findJSXElements
+#### findJSXElements
 
-- findJSXElementsByModuleName
+Finds all JSXElements optionally filtered by name
 
-- hasAttributes
+#### findJSXElementsByModuleName
 
-- hasChildren
+Finds all JSXElements by module name. Given
 
-- childNodes
+```js
+    var Bar = require('Foo');
+    <Bar />
+```
+    
+findJSXElementsByModuleName('Foo') will find <Bar />, without having to
+know the variable name.
 
-- childElements
+#### hasAttributes
 
-- getRootName
+Filter method for attributes.
+
+#### hasChildren
+
+Filter elements which contain a specific child type
+
+#### childNodes
+
+Returns all child nodes, including literals and expressions.
+
+#### childElements
+
+Returns all children that are JSXElements.
+
+#### getRootName
+
+Given a JSXElement, returns its "root" name. E.g. it would return "Foo" for
+both <Foo /> and <Foo.Bar />.
 
 
 ## Templates
 
 TODO
+
+#### statement
+
+#### statements
+
+#### expresssion
