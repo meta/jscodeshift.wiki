@@ -53,8 +53,8 @@ Returns a new collection containing only the element at position index.
 
 In case of a negative index, the element is taken from the end:
 
-  .at(0)  - first element
-  .at(-1) - last element
+- .at(0)  - first element
+- .at(-1) - last element
 
 #### get
 
@@ -165,8 +165,7 @@ Returns all children that are JSXElements.
 
 #### getRootName
 
-Given a JSXElement, returns its "root" name. E.g. it would return "Foo" for
-both <Foo /> and <Foo.Bar />.
+Given a JSXElement, returns its "root" name. E.g. it would return `Foo` for both `<Foo />` and `<Foo.Bar />`.
 
 
 ## Templates
