@@ -140,8 +140,8 @@ Finds all JSXElements optionally filtered by name
 Finds all JSXElements by module name. Given
 
 ```js
-    var Bar = require('Foo');
-    <Bar />
+var Bar = require('Foo');
+<Bar />
 ```
     
 findJSXElementsByModuleName('Foo') will find <Bar />, without having to
