@@ -2,9 +2,9 @@
 
 TODO
 
-## Paths
+## NodePaths
 
-`Path`s or `NodePath`s wrap the actual AST node and provide information that is not available when looking at the node in isolation.  Refer to [ast-types](https://github.com/benjamn/ast-types#nodepath) for a more elaborate description.
+`NodePath`s (aka `Path`s) wrap the actual AST node and provide information that is not available when looking at the node in isolation.  Refer to [ast-types][nodepath] for a more elaborate description.
 
 #### parent
 
@@ -12,7 +12,7 @@ The wrapped AST node's parent, wrapped in another `NodePath`.
 
 #### scope
 
-Scope information about the wrapped AST node.  See [ast-types](https://github.com/benjamn/ast-types#scope) for more info.
+Scope information about the wrapped AST node.  See [ast-types][scope] for more info.
 
 #### node
 
@@ -26,8 +26,10 @@ Same as `node`
 
 ## Collections
 
+A `Collection` is a generic collection of `NodePath`s. It only has a [generic API][collection] to access and process the elements of the list. It doesn't know anything about AST types.
+
 #### filter
-  
+
 Returns a new collection containing the nodes for which the callback returns `true`.
 
 #### forEach
@@ -149,7 +151,7 @@ Finds all JSXElements by module name. Given
 var Bar = require('Foo');
 <Bar />
 ```
-    
+
 findJSXElementsByModuleName('Foo') will find <Bar />, without having to
 know the variable name.
 
@@ -183,3 +185,8 @@ TODO
 #### statements
 
 #### expresssion
+
+
+[nodepath]: https://github.com/benjamn/ast-types#nodepath
+[scope]: https://github.com/benjamn/ast-types#scope
+[collection]: https://github.com/facebook/jscodeshift/blob/master/src/Collection.js
