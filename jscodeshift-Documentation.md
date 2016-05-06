@@ -4,13 +4,19 @@ TODO
 
 ## Paths
 
-TODO
+`Path`s or `NodePath`s wrap the actual AST node and provide information that is not available when looking at the node in isolation.  Refer to [ast-types](https://github.com/benjamn/ast-types#nodepath) for a more elaborate description.
 
 #### parent
 
+The wrapped AST node's parent, wrapped in another `NodePath`.
+
 #### scope
 
+Scope information about the wrapped AST node.  See [ast-types](https://github.com/benjamn/ast-types#scope) for more info.
+
 #### node
+
+The wrapped AST node.
 
 #### value
 
