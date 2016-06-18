@@ -8,4 +8,5 @@
 ## Tools using jscodeshift
 
 - [ava-codemods](https://github.com/jamestalmage/ava-codemods) - Codemods for AVA https://ava.li
+- [lodash-codemods](https://github.com/jfmengels/lodash-codemods) - "This module contains a set of codemods that enable you to upgrade your code between various Lodash releases."
 - [lib-upgrader](https://github.com/jfmengels/lib-upgrader) - "This tool helps you to create a simple CLI to apply the codemods that you wrote, so that users can easily upgrade their code between various releases of your library."
